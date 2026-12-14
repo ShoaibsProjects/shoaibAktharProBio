@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noimageindex,nosnippet">
+<meta name="referrer" content="no-referrer">
+<title>Personal profile</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-y9jtheYP4diF+w/Ih8wID2xM5q/ED+PWvp9V6U0FYX0='; base-uri 'none'; form-action 'none'"><style>
+  :root {
+    color-scheme: light;
+    --ink: #152b25;
+    --green: #173e32;
+    --cream: #f9f6ee;
+    --muted: #43574f;
+    --accent: #a74938;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    padding: clamp(16px, 6vw, 72px);
+    font: 1rem/1.55 ui-sans-serif, system-ui, sans-serif;
+    color: var(--ink);
+    background: #e8e9dd;
+    background-image: radial-gradient(ellipse at 18% 12%, #f9f5e6, #dfe8db 74%);
+  }
+  main {
+    width: min(100%, 830px);
+    display: grid;
+    grid-template-columns: 38% minmax(0, 1fr);
+    min-height: 420px;
+    background: var(--cream);
+    border: 1px solid #1b3b301c;
+    box-shadow: 0 22px 70px #1b3b301c;
+  }
+  .art { position: relative; overflow: hidden; background: var(--green); }
+  .art::before, .art::after {
+    content: '';
+    position: absolute;
+    width: 75%; height: 82%;
+    left: 21%; top: 21%;
+    border: 1px solid #e4ddad91;
+    border-radius: 48% 48% 0 0;
+    transform: rotate(21deg);
+    transform-origin: 50% 80%;
+  }
+  .art::after {
+    width: 56%; height: 74%;
+    left: 19%; top: 30%;
+    border: 1px solid #efdba999;
+    transform: rotate(-17deg);
+    box-shadow: -22px 17px 0 #b9ad631f, -45px 34px 0 #b9ad6314;
+  }
+  .content { align-self: center; min-width: 0; padding: clamp(26px, 5vw, 54px); }
+  h1 {
+    font: 400 clamp(2.45rem, 5vw, 4.2rem)/.98 Georgia, 'Times New Roman', serif;
+    letter-spacing: -.061em;
+    max-width: 10ch;
+    margin: 0 0 20px;
+  }
+  h1::before {
+    content: '';
+    display: block;
+    width: 2.5rem;
+    height: 3px;
+    margin-bottom: 20px;
+    background: var(--accent);
+  }
+  p { margin: 0 0 21px; max-width: 38ch; color: var(--muted); }
+  #check { margin: 0 0 14px; min-height: 65px; }
+  #check[data-size="compact"] { min-height: 140px; }
+  @media (min-width: 621px) { #check { max-width: 360px; } }
+  .status { min-height: 1.6em; font-size: .87rem; margin-bottom: 10px; }
+  .status:empty { margin: 0; min-height: 0; }
+  .button {
+    display: inline-flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding: 12px 17px;
+    min-height: 48px;
+    border: 1px solid var(--green);
+    border-radius: 3px;
+    color: #fff;
+    background: var(--green);
+    text-decoration: none;
+    font: inherit;
+    font-weight: 650;
+    cursor: pointer;
+    transition: background 160ms ease;
+  }
+  .button:hover:not(:disabled) { background: #225844; }
+  .button:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+  .button:disabled { opacity: .65; cursor: wait; }
+  @media (max-width: 620px) {
+    main { grid-template-columns: 1fr; min-height: 0; }
+    .art { height: clamp(92px, 20vw, 130px); }
+    .art::before { top: -24%; left: 37%; width: 37%; height: 188%; }
+    .art::after { top: -12%; left: 28%; width: 32%; height: 164%; }
+  }
+  @media (max-width: 380px) {
+    .content { padding-inline: 16px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .button { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="art" aria-hidden="true"></div>
+  <div class="content"><h1>Personal profile</h1>
+<p>Just a little step to help keep this page safe.</p>
+<a class="button" href="https://profile-verification-gateway.shoaibtest2.workers.dev/">Continue <span aria-hidden="true">→</span></a></div>
+</main>
+</body>
+</html>
